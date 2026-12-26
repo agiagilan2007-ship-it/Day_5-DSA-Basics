@@ -35,6 +35,22 @@ print("Array after removing duplicates:", arr[:new_length])
 # -------------------- Practice Exercise --------------------
 # Modify the function to work on an unsorted array (use extra space if needed)
 
+def remove_duplicates(arr):
+    seen = set()
+    result = []
+
+    for num in arr:
+        if num not in seen:
+            seen.add(num)
+            result.append(num)
+
+    return result
+
+
+arr = [4, 2, 4, 1, 2, 5, 1]
+
+print(remove_duplicates(arr))
+
 
 # ====================== AI PROMPT ======================
 # Copy the prompt below and paste it to any AI
